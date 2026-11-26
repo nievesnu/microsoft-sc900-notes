@@ -3,9 +3,9 @@
 ![Microsoft Learn](https://img.shields.io/badge/Microsoft%20Learn-SC--900-0078D4?logo=microsoft&logoColor=white)
 ![Status](https://img.shields.io/badge/status-in%20progress-yellow)
 
-🇬🇧 My study notes for the Microsoft SC-900 learning path (Security, Compliance and Identity Fundamentals). Notes are written in Spanish.
+**EN** · My study notes for the Microsoft SC-900 learning path (Security, Compliance and Identity Fundamentals). Notes are written in Spanish.
 
-🇪🇸 Mis apuntes de la ruta de aprendizaje SC-900 de Microsoft Learn (fundamentos de seguridad, cumplimiento e identidad).
+**ES** · Mis apuntes de la ruta de aprendizaje SC-900 de Microsoft Learn (fundamentos de seguridad, cumplimiento e identidad).
 
 ---
 
